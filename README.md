@@ -1,6 +1,6 @@
 # Colorz Rounded Theme for Orpheus
 
-A dynamic color theme with rounded corners for [Orpheus](https://github.com/Collectif-Pixel/orpheus).
+A dynamic color theme with rounded corners for [Orpheus](https://github.com/Tiakin/orpheus).
 
 ## Preview
 
