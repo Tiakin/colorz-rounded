@@ -13,13 +13,6 @@ Background color automatically adapts to the album artwork using color extractio
 - Automatic text color adjustment (light/dark)
 - Smooth color transitions
 
-## Installation
-
-```bash
-orpheus add @roseratugo/colorz-rounded
-orpheus use @roseratugo/colorz-rounded
-```
-
 ## License
 
 MIT
